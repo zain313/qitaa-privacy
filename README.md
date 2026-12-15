@@ -1,13 +1,12 @@
-# Qotaa (قطعة) privacy policy and terms
+# Qotaa (قطعة) terms, and the privacy policy's old address
 
-The privacy policy of the Qotaa app, in Arabic, Kurdish (Sorani) and English:
-https://zain313.github.io/qitaa-privacy/
+The privacy policy of the Qotaa app moved to https://qotaa.app/privacy
+(Arabic, Kurdish (Sorani) and English). This site's root,
+https://zain313.github.io/qitaa-privacy/, forwards there, keeping
+`?lang=ar|ckb|en` and `#delete-account`.
 
-Its terms and conditions, in the same three languages (once published):
+The terms and conditions, in the same three languages:
 https://zain313.github.io/qitaa-privacy/terms/
-
-- `?lang=ar|ckb|en` picks the language; otherwise the browser's language.
-- `#delete-account` opens the policy's account deletion section.
-- `terms/#refunds` opens the terms' no-refunds section.
+(`?lang=ar|ckb|en` picks the language; `#refunds` opens the no-refunds section).
 
 Published from the app's repository; edits made here are overwritten.
